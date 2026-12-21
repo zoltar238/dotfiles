@@ -28,9 +28,9 @@ hl.on("hyprland.start", function()
 	hl.exec_cmd(programs.fileManager, { workspace = "8", no_initial_focus = true, monitor = "DP-2" })
 	hl.exec_cmd(programs.terminal, { workspace = "1", no_initial_focus = true, monitor = "DP-1" })
 	hl.exec_cmd(programs.browser, { workspace = "6", no_initial_focus = true, monitor = "DP-2" })
-	hl.exec_cmd(programs.whatsapp, { workspace = "9", no_initial_focus = true, monitor = "DP-2" })
+	hl.exec_cmd(programs.ferdium, { workspace = "9", no_initial_focus = true, monitor = "DP-2" })
 	hl.exec_cmd(programs.flameshot, { workspace = "9", no_initial_focus = true, monitor = "DP-2" })
-	hl.exec_cmd(programs.discord, { workspace = "9", no_initial_focus = true, monitor = "DP-2" })
+	-- hl.exec_cmd(programs.discord, { workspace = "9", no_initial_focus = true, monitor = "DP-2" })
 	-- Wait for internet connection before opening spotify to avoid errors
 	hl.exec_cmd(
 		"sh -c 'until ping -c 1 -W 1 1.1.1.1 >/dev/null 2>&1; do sleep 1; done; exec " .. programs.spotify .. "'",
@@ -83,6 +83,9 @@ hl.config({
 		layout = "master",
 	},
 	decoration = {
+		wobble = {
+			enabled = true,
+		},
 		rounding = 15,
 		rounding_power = 3,
 		active_opacity = 1.0,
